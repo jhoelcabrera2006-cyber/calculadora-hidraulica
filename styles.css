@@ -1,0 +1,121 @@
+/* Estilos Globales */
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+header {
+    border-bottom: 2px solid #3b82f6;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+header h1 { margin: 0; font-size: 1.8rem; }
+.autor { margin: 0; color: #94a3b8; font-size: 1rem; }
+
+/* Distribución en dos columnas */
+.main-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+@media(min-width: 768px) {
+    .main-layout { grid-template-columns: 1.2fr 0.8fr; }
+}
+
+h2, h3 { color: #38bdf8; margin-top: 0; }
+h2 { border-bottom: 1px solid #334155; padding-bottom: 8px; }
+
+/* Formulario de entradas */
+.grid-inputs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.input-group { display: flex; flex-direction: column; }
+.input-group label { font-size: 0.85rem; color: #94a3b8; margin-bottom: 6px; }
+.input-group input {
+    background-color: #0f172a;
+    border: 1px solid #475569;
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+}
+.input-group input:focus { border-color: #38bdf8; }
+
+/* Botón de acción */
+button {
+    background-color: #ea580c;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s, transform 0.1s;
+}
+button:hover { background-color: #c2410c; }
+button:active { transform: scale(0.98); }
+
+/* Caja de Resultados */
+.results-box {
+    background-color: #0f172a;
+    padding: 20px;
+    border-radius: 8px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 25px;
+    border: 1px solid #334155;
+}
+
+.col-results p { margin: 8px 0; font-size: 1rem; }
+.highlight { font-weight: bold; color: #38bdf8; }
+
+.total-box {
+    grid-column: span 2;
+    border-top: 1px dashed #334155;
+    padding-top: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.success { font-weight: bold; color: #4ade80; font-size: 1.1rem; }
+
+/* Contenedor del Canvas */
+.visual-panel {
+    display: flex;
+    flex-direction: column;
+}
+.canvas-wrapper {
+    background-color: #111827;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    display: flex;
+    justify-content: center;
+}
+canvas { max-width: 100%; height: auto; }
+.caption { font-size: 0.85rem; color: #64748b; text-align: center; margin-top: 10px; }
